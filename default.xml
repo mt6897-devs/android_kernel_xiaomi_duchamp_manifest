@@ -41,6 +41,7 @@
   <!-- duchamp kernel  -->
   <project path="kernel_device_modules-6.1" name="mt6897-devs/android_kernel_device_modules_6.1" remote="github" revision="lineage-24.0" sync-c="true">
     <linkfile src="build.config.duchamp" dest="build.config" />
+    <linkfile src="build_mgk_64_k61.sh" dest="build_mgk_64_k61.sh" />
   </project>
   <project path="vendor/mediatek/kernel_modules" name="mt6897-devs/android_vendor_mediatek_kernel_modules" remote="github" revision="lineage-24.0" sync-c="true"/>
 </manifest>
