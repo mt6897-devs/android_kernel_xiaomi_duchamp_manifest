@@ -17,7 +17,7 @@
   <project path="build/bazel_mgk_rules" name="LineageOS/android_kernel_build_bazel_mgk_rules" remote="github" revision="refs/heads/lineage-24.0" sync-c="true" >
     <linkfile src="kleaf/bazel.WORKSPACE" dest="WORKSPACE" />
   </project>
-  <project path="kernel-6.1" name="kernel/common" revision="android14-6.1-2026-09" upstream="android14-6.1-2026-09" dest-branch="android14-6.1-2026-09" />
+  <project path="kernel-6.1" name="mt6897-devs/android_kernel_6.1" remote="github" revision="refs/heads/lineage-24.0" sync-c="true"/>
   <!-- Uncomment for local testing only -->
   <!-- project path="kernel/tests" name="kernel/tests" revision="main-kernel" clone-depth="1" / -->
   <project path="kernel/configs" name="kernel/configs" revision="main" upstream="main" dest-branch="main" />
