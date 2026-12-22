@@ -17,7 +17,7 @@
   <project path="build/bazel_mgk_rules" name="LineageOS/android_kernel_build_bazel_mgk_rules" remote="github" revision="refs/heads/lineage-24.0" sync-c="true" >
     <linkfile src="kleaf/bazel.WORKSPACE" dest="WORKSPACE" />
   </project>
-  <project path="kernel-6.1" name="mt6897-devs/android_kernel_6.1" remote="github" revision="refs/heads/lineage-24.0" sync-c="true"/>
+  <project path="kernel-6.1" name="LineageOS/android_kernel_xiaomi_mt6897" remote="github" revision="refs/heads/lineage-24.0" sync-c="true"/>
   <!-- Uncomment for local testing only -->
   <!-- project path="kernel/tests" name="kernel/tests" revision="main-kernel" clone-depth="1" / -->
   <project path="kernel/configs" name="kernel/configs" revision="main" upstream="main" dest-branch="main" />
@@ -39,9 +39,9 @@
   <project path="external/python/absl-py" name="platform/external/python/absl-py" />
 
   <!-- duchamp kernel  -->
-  <project path="kernel_device_modules-6.1" name="mt6897-devs/android_kernel_device_modules_6.1" remote="github" revision="lineage-24.0" sync-c="true">
+  <project path="kernel_device_modules-6.1" name="LineageOS/android_kernel_xiaomi_duchamp-modules" remote="github" revision="refs/heads/lineage-24.0" sync-c="true">
     <linkfile src="build.config.duchamp" dest="build.config" />
     <linkfile src="build_mgk_64_k61.sh" dest="build_mgk_64_k61.sh" />
   </project>
-  <project path="vendor/mediatek/kernel_modules" name="mt6897-devs/android_vendor_mediatek_kernel_modules" remote="github" revision="lineage-24.0" sync-c="true"/>
+  <project path="vendor/mediatek/kernel_modules" name="LineageOS/android_kernel_xiaomi_duchamp-mediatek_modules" remote="github" revision="refs/heads/lineage-24.0" sync-c="true"/>
 </manifest>
